@@ -9,4 +9,4 @@ End-to-end ML system: TF-IDF + 6 algorithms compared on the full AG News dataset
 
 Run locally: `pip install -r requirements.txt` then `streamlit run app.py`
 
-Live app: https://YOUR-APP-NAME.streamlit.app
+Live app: https://news-topic-classification-areebaa063.streamlit.app/
